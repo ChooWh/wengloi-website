@@ -118,7 +118,7 @@ UI = {
         "hoursv": "Mon–Fri: 8:30 am – 7:30 pm<br>Sat–Sun: 8:30 am – 5:30 pm",
         "map": "Open in Google Maps →", "since": "Since 1989",
         "rights": "Weng Loi Machinery Engineering. All rights reserved.",
-        "wa_text": WA_EN, "locale": "en_MY", "lang": "en", "skip": "Skip to content",
+        "wa_text": WA_EN, "locale": "en_MY", "lang": "en", "skip": "Skip to content", "ann": "Open 7 days: Mon–Fri 8:30 am–7:30 pm, Sat–Sun 8:30 am–5:30 pm", "bcall": "Call",
     },
     "zh": {
         "home": "首页", "services": "服务项目", "contact": "联系我们", "wa": "WhatsApp 联系",
@@ -131,7 +131,7 @@ UI = {
         "hoursv": "周一至周五：上午 8:30 – 晚上 7:30<br>周六至周日：上午 8:30 – 下午 5:30",
         "map": "在 Google 地图中打开 →", "since": "创立于1989年",
         "rights": "永來機械工程 版权所有。",
-        "wa_text": None, "locale": "zh_CN", "lang": "zh-Hans", "skip": "跳到主要内容",
+        "wa_text": None, "locale": "zh_CN", "lang": "zh-Hans", "skip": "跳到主要内容", "ann": "每天营业：周一至周五 上午 8:30 – 晚上 7:30，周六至周日 上午 8:30 – 下午 5:30", "bcall": "致电",
     },
 }
 
@@ -220,6 +220,7 @@ def build_service(svc, lang, zh):
 </head>
 <body>
 <a class="skip" href="#main">{ui['skip']}</a>
+<div class="ann"><div class="wrap"><span>{ui['ann']}</span><a href="{wa}" target="_blank" rel="noopener">WhatsApp +60 17-701 4268</a></div></div>
 <header>
   <div class="wrap nav">
     <a class="logo" href="{home}">
@@ -271,6 +272,7 @@ def build_service(svc, lang, zh):
     <div>© {ui['rights']}</div>
   </div>
 </footer>
+<div class="mbar"><a class="btn" href="{wa}" target="_blank" rel="noopener">WhatsApp</a><a class="btn alt" href="tel:+60177014268">{ui['bcall']}</a></div>
 <script src="{up}assets/js/site.js" defer></script>
 </body>
 </html>
