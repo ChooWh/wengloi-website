@@ -92,9 +92,7 @@ def build_zh_home(zh):
              '<div class="lang" role="group" aria-label="Language / 语言"><a href="../" data-lang="en" hreflang="en" lang="en">EN</a>'
              '<a href="./" data-lang="zh" hreflang="zh-Hans" lang="zh-Hans" aria-current="true">中文</a></div>', s, flags=re.S)
 
-    # Marquee and WhatsApp prefilled text.
-    marq = "".join("<span>%s <i>•</i></span>" % w for w in zh["marquee"])
-    s = sub1(r'(<div class="track" id="mtrack">\s*).*?(\s*</div>)', lambda m: m.group(1) + marq + m.group(2), s, flags=re.S)
+    # WhatsApp prefilled text.
     s = s.replace("text=" + urllib.parse.quote(WA_EN), "text=" + urllib.parse.quote(zh["wa_text"]))
 
     # Paths: the page lives one folder down.
@@ -120,7 +118,7 @@ UI = {
         "hoursv": "Mon–Fri: 8:30 am – 7:30 pm<br>Sat–Sun: 8:30 am – 5:30 pm",
         "map": "Open in Google Maps →", "since": "Since 1989",
         "rights": "Weng Loi Machinery Engineering. All rights reserved.",
-        "wa_text": WA_EN, "locale": "en_MY", "lang": "en",
+        "wa_text": WA_EN, "locale": "en_MY", "lang": "en", "skip": "Skip to content", "ann": "Open 7 days: Mon–Fri 8:30 am–7:30 pm, Sat–Sun 8:30 am–5:30 pm", "bcall": "Call",
     },
     "zh": {
         "home": "首页", "services": "服务项目", "contact": "联系我们", "wa": "WhatsApp 联系",
@@ -133,7 +131,7 @@ UI = {
         "hoursv": "周一至周五：上午 8:30 – 晚上 7:30<br>周六至周日：上午 8:30 – 下午 5:30",
         "map": "在 Google 地图中打开 →", "since": "创立于1989年",
         "rights": "永來機械工程 版权所有。",
-        "wa_text": None, "locale": "zh_CN", "lang": "zh-Hans",
+        "wa_text": None, "locale": "zh_CN", "lang": "zh-Hans", "skip": "跳到主要内容", "ann": "每天营业：周一至周五 上午 8:30 – 晚上 7:30，周六至周日 上午 8:30 – 下午 5:30", "bcall": "致电",
     },
 }
 
@@ -183,9 +181,9 @@ def build_service(svc, lang, zh):
     ld_html = "\n".join('<script type="application/ld+json">\n%s\n</script>' % json.dumps(x, ensure_ascii=False, indent=1) for x in ld)
 
     sections = "\n".join(
-        '<section><div class="wrap"><h2>%s</h2>%s</div></section>' % (h, body) for h, body in c["sections"])
+        '<section class="page-sec"><div class="wrap"><h2>%s</h2>%s</div></section>' % (h, body) for h, body in c["sections"])
     photos = "".join(
-        '<figure><img src="%sassets/img/%s" alt="%s" loading="lazy" width="600" height="420"><figcaption>%s</figcaption></figure>'
+        '<figure><div class="zoom"><img src="%sassets/img/%s" alt="%s" loading="lazy" width="600" height="420"></div><figcaption>%s</figcaption></figure>'
         % (up, f, html.escape(en if lang == "en" else zcap), html.escape(en if lang == "en" else zcap))
         for f, en, zcap in svc["photos"])
     faq = "".join('<details><summary>%s</summary><p>%s</p></details>' % (html.escape(q), html.escape(a)) for q, a in c["faq"])
@@ -217,45 +215,48 @@ def build_service(svc, lang, zh):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">{font}
-<link rel="stylesheet" href="{up}assets/css/service.css">
+<link rel="stylesheet" href="{up}assets/css/site.css">
 {ld_html}
 </head>
 <body>
+<a class="skip" href="#main">{ui['skip']}</a>
+<div class="ann"><div class="wrap"><span>{ui['ann']}</span><a href="{wa}" target="_blank" rel="noopener">WhatsApp +60 17-701 4268</a></div></div>
 <header>
   <div class="wrap nav">
     <a class="logo" href="{home}">
       <img src="{up}assets/img/logo.png" alt="Weng Loi Machinery Engineering logo" width="46" height="46">
       <div><div class="cn">永來機械工程</div><div class="en">WENG LOI MACHINERY ENGINEERING</div></div>
     </a>
-    <nav class="menu">
-      <a class="hide-sm" href="{home}#services">{ui['services']}</a>
-      <a class="hide-sm" href="#contact">{ui['contact']}</a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="{home}#services">{ui['services']}</a>
+      <a href="#contact">{ui['contact']}</a>
       <span class="lang" role="group" aria-label="Language / 语言"><a href="{'./' if lang == 'en' else other}" hreflang="en" lang="en"{' aria-current="true"' if lang == 'en' else ''}>EN</a><a href="{other if lang == 'en' else './'}" hreflang="zh-Hans" lang="zh-Hans"{' aria-current="true"' if lang == 'zh' else ''}>中文</a></span>
-      <a class="cta-wa" href="{wa}" target="_blank" rel="noopener">{ui['wa']}</a>
+      <a class="nav-cta" href="{wa}" target="_blank" rel="noopener">{ui['wa']}</a>
     </nav>
   </div>
 </header>
-<div class="hero">
+<div class="page-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Breadcrumb"><a href="{home}">{ui['home']}</a> › <a href="{home}#services">{ui['services']}</a> › {c['name']}</nav>
     <h1>{c['h1']}</h1>
     <p>{c['intro']}</p>
     <div class="btns">
-      <a class="btn btn-wa" href="{wa}" target="_blank" rel="noopener">{ui['btn_wa']}</a>
-      <a class="btn btn-line" href="tel:+60177014268">{ui['btn_call']}</a>
+      <a class="btn" href="{wa}" target="_blank" rel="noopener">{ui['btn_wa']}</a>
+      <a class="btn alt" href="tel:+60177014268">{ui['btn_call']}</a>
     </div>
   </div>
 </div>
-<main>
+<main id="main">
 {sections}
-<section><div class="wrap"><h2>{ui['photos']}</h2><div class="photos">{photos}</div></div></section>
-<section class="faq"><div class="wrap"><h2>{ui['faq']}</h2>{faq}</div></section>
-<section><div class="wrap"><h2>{ui['related']}</h2><div class="related">{related}</div></div></section>
-<section class="contact" id="contact"><div class="wrap">
+<section class="page-sec"><div class="wrap"><h2>{ui['photos']}</h2><div class="photos">{photos}</div></div></section>
+<section class="page-sec faq"><div class="wrap"><h2>{ui['faq']}</h2>{faq}</div></section>
+<section class="page-sec"><div class="wrap"><h2>{ui['related']}</h2><div class="related">{related}</div></div></section>
+<section class="page-sec contact" id="contact"><div class="wrap">
   <h2>{ui['ct_h']}</h2><p>{ui['ct_p']}</p>
   <div class="btns">
-    <a class="btn btn-wa" href="{wa}" target="_blank" rel="noopener">💬 WhatsApp Lily: 017-701 4268</a>
-    <a class="btn btn-line" href="tel:+60177014268">📞 017-701 4268</a>
+    <a class="btn" href="{wa}" target="_blank" rel="noopener">WhatsApp Lily: 017-701 4268</a>
+    <a class="btn alt" href="tel:+60177014268">Call 017-701 4268</a>
   </div>
   <div class="info">
     <div><h3>{ui['workshop']}</h3><p>{ui['addr']}</p></div>
@@ -271,6 +272,8 @@ def build_service(svc, lang, zh):
     <div>© {ui['rights']}</div>
   </div>
 </footer>
+<div class="mbar"><a class="btn" href="{wa}" target="_blank" rel="noopener">WhatsApp</a><a class="btn alt" href="tel:+60177014268">{ui['bcall']}</a></div>
+<script src="{up}assets/js/site.js" defer></script>
 </body>
 </html>
 """

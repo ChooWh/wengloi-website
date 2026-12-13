@@ -115,39 +115,47 @@
   ]
 }
 </script>
-<style>
-:root{--navy:#0D2B52;--red:#E30613;--steel:#6B6F76;--light:#F2F4F7}
-*{box-sizing:border-box}
-body{margin:0;font-family:'Montserrat',Arial,'Noto Sans SC','Microsoft YaHei',sans-serif;color:var(--navy);line-height:1.65;background:#fff}
-header{background:var(--navy);color:#fff;padding:16px 20px}
-header a{color:#fff;text-decoration:none;font-weight:700}
-main{max-width:760px;margin:0 auto;padding:36px 20px 64px}
-h1{font-size:clamp(26px,5vw,38px);line-height:1.2;margin:0 0 8px}
-h2{font-size:19px;margin:0 0 6px}
-section{padding:18px 0;border-bottom:1px solid var(--light)}
-p{margin:0;color:#2a3f5e}
-.cta{display:inline-block;margin-top:28px;background:#25D366;color:#fff;padding:14px 26px;border-radius:8px;font-weight:700;text-decoration:none}
-.alt{margin-top:24px;font-size:14px}
-a{color:var(--navy)}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-<header><a href="/">← Weng Loi Machinery Engineering</a></header>
-<main>
-<h1>Weng Loi Machinery Engineering: frequently asked questions</h1>
-<section><h2>What does Weng Loi Machinery Engineering do?</h2><p>Weng Loi Machinery Engineering is a machine shop in Ipoh, Perak, Malaysia, operating since 1989. It offers repair and reconditioning of machinery parts, CNC machining, manual machining, prototyping, modification, and welding and fabrication, all under one roof.</p></section>
-<section><h2>Where is Weng Loi Machinery Engineering located?</h2><p>The workshop is at No 5 &amp; 7, Hala Menglembu Timur 1, Kawasan Perindustrian Ringan Menglembu Timur, 31450 Ipoh, Perak, Malaysia.</p></section>
-<section><h2>What are the opening hours?</h2><p>Monday to Friday 8:30 am to 7:30 pm, and Saturday and Sunday 8:30 am to 5:30 pm. The workshop is open on Sundays.</p></section>
-<section><h2>How long a shaft can Weng Loi turn?</h2><p>Up to 4 metres (4,000 mm) in length and ø300 mm in diameter, on the long-bed lathes. Flanges and plates up to ø1,600 mm in diameter are faced on a separate face lathe. The workshop has 23 manual horizontal lathes in total.</p></section>
-<section><h2>What CNC capacity does Weng Loi have?</h2><p>Three CNC lathes (up to ø440 mm diameter and 820 mm length, including high-precision machines) and one HV-8 CNC machining centre (800 × 500 × 500 mm travel) with a 1,000 × 500 mm table, 12,000 rpm spindle and 700 kg maximum load.</p></section>
-<section><h2>What kinds of parts can Weng Loi repair or recondition?</h2><p>Worn shafts, gears, rollers and rotors can be restored to specification, so customers do not have to wait months for an overseas replacement. Where needed, build-up welding is done on worn surfaces before re-machining.</p></section>
-<section><h2>Can Weng Loi make a part without a drawing?</h2><p>Yes. Parts can be made from a drawing, a sample or a sketch. If there is no drawing, the team can measure or 3D-scan the worn original (with a Creality Scan Raptor handheld 3D scanner) and reverse-engineer the part.</p></section>
-<section><h2>How do I get a quote?</h2><p>WhatsApp a photo, drawing or sample of the part to Lily on +60 17-701 4268. A phone photo with rough dimensions is enough to start. The engineers assess whether to repair, recondition or make a new part, and quote the practical, economical option. For urgent breakdowns, say so in the message.</p></section>
-<section><h2>What materials does Weng Loi machine?</h2><p>Steels, non-ferrous metals, plastics and composites.</p></section>
-<section><h2>How long has Weng Loi been in business, and who founded it?</h2><p>Weng Loi has operated in Ipoh since 1989. It was founded by Choo Tuon Loi, a machinist with over 50 years at the lathe. The company today has a team of 19.</p></section>
-<section><h2>How can I contact Weng Loi?</h2><p>WhatsApp or call +60 17-701 4268, or email wlmec.eng@gmail.com. Instagram: @weng_loi_machinery.</p></section>
-<a class="cta" href="https://wa.me/60177014268" rel="noopener">WhatsApp +60 17-701 4268</a>
-<p class="alt"><a href="/zh/faq/" hreflang="zh-Hans">中文版</a></p>
-</main>
+<a class="skip" href="#main">Skip to content</a>
+<div class="ann"><div class="wrap"><span>Open 7 days: Mon–Fri 8:30 am–7:30 pm, Sat–Sun 8:30 am–5:30 pm</span><a href="https://wa.me/60177014268?text=Hi%20Lily%2C%20I%20have%20a%20machining%20enquiry." target="_blank" rel="noopener">WhatsApp +60 17-701 4268</a></div></div>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><img src="/assets/img/logo.png" alt="Weng Loi Machinery Engineering logo" width="46" height="44"><div><div class="cn">永來機械工程</div><div class="en">WENG LOI MACHINERY ENGINEERING</div></div></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu">☰</button>
+    <nav class="menu" id="menu">
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <span class="lang" role="group" aria-label="Language / 语言"><a href="/faq/" hreflang="en" lang="en" aria-current="true">EN</a><a href="/zh/faq/" hreflang="zh-Hans" lang="zh-Hans">中文</a></span>
+      <a class="nav-cta" href="https://wa.me/60177014268?text=Hi%20Lily%2C%20I%20have%20a%20machining%20enquiry." target="_blank" rel="noopener">WhatsApp Us</a>
+    </nav>
+  </div>
+</header>
+<div class="page-hero"><div class="wrap">
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> › Frequently asked questions</nav>
+  <h1>Weng Loi Machinery Engineering: frequently asked questions</h1>
+  <div class="btns"><a class="btn" href="https://wa.me/60177014268?text=Hi%20Lily%2C%20I%20have%20a%20machining%20enquiry." target="_blank" rel="noopener">WhatsApp a photo of your part</a><a class="btn alt" href="tel:+60177014268">017-701 4268</a></div>
+</div></div>
+<main id="main"><div class="wrap" style="padding-top:48px;padding-bottom:72px">
+<div class="qa"><h2>What does Weng Loi Machinery Engineering do?</h2><p>Weng Loi Machinery Engineering is a machine shop in Ipoh, Perak, Malaysia, operating since 1989. It offers repair and reconditioning of machinery parts, CNC machining, manual machining, prototyping, modification, and welding and fabrication, all under one roof.</p></div>
+<div class="qa"><h2>Where is Weng Loi Machinery Engineering located?</h2><p>The workshop is at No 5 &amp; 7, Hala Menglembu Timur 1, Kawasan Perindustrian Ringan Menglembu Timur, 31450 Ipoh, Perak, Malaysia.</p></div>
+<div class="qa"><h2>What are the opening hours?</h2><p>Monday to Friday 8:30 am to 7:30 pm, and Saturday and Sunday 8:30 am to 5:30 pm. The workshop is open on Sundays.</p></div>
+<div class="qa"><h2>How long a shaft can Weng Loi turn?</h2><p>Up to 4 metres (4,000 mm) in length and ø300 mm in diameter, on the long-bed lathes. Flanges and plates up to ø1,600 mm in diameter are faced on a separate face lathe. The workshop has 23 manual horizontal lathes in total.</p></div>
+<div class="qa"><h2>What CNC capacity does Weng Loi have?</h2><p>Three CNC lathes (up to ø440 mm diameter and 820 mm length, including high-precision machines) and one HV-8 CNC machining centre (800 × 500 × 500 mm travel) with a 1,000 × 500 mm table, 12,000 rpm spindle and 700 kg maximum load.</p></div>
+<div class="qa"><h2>What kinds of parts can Weng Loi repair or recondition?</h2><p>Worn shafts, gears, rollers and rotors can be restored to specification, so customers do not have to wait months for an overseas replacement. Where needed, build-up welding is done on worn surfaces before re-machining.</p></div>
+<div class="qa"><h2>Can Weng Loi make a part without a drawing?</h2><p>Yes. Parts can be made from a drawing, a sample or a sketch. If there is no drawing, the team can measure or 3D-scan the worn original (with a Creality Scan Raptor handheld 3D scanner) and reverse-engineer the part.</p></div>
+<div class="qa"><h2>How do I get a quote?</h2><p>WhatsApp a photo, drawing or sample of the part to Lily on +60 17-701 4268. A phone photo with rough dimensions is enough to start. The engineers assess whether to repair, recondition or make a new part, and quote the practical, economical option. For urgent breakdowns, say so in the message.</p></div>
+<div class="qa"><h2>What materials does Weng Loi machine?</h2><p>Steels, non-ferrous metals, plastics and composites.</p></div>
+<div class="qa"><h2>How long has Weng Loi been in business, and who founded it?</h2><p>Weng Loi has operated in Ipoh since 1989. It was founded by Choo Tuon Loi, a machinist with over 50 years at the lathe. The company today has a team of 19.</p></div>
+<div class="qa"><h2>How can I contact Weng Loi?</h2><p>WhatsApp or call +60 17-701 4268, or email wlmec.eng@gmail.com. Instagram: @weng_loi_machinery.</p></div>
+<p style="margin-top:36px"><a class="btn alt" href="/#services">See services</a></p>
+</div></main>
+<footer><div class="wrap"><div><b>Weng Loi Machinery Engineering</b> 永來機械工程</div><div>© All rights reserved</div></div></footer>
+<div class="mbar"><a class="btn" href="https://wa.me/60177014268?text=Hi%20Lily%2C%20I%20have%20a%20machining%20enquiry." target="_blank" rel="noopener">WhatsApp</a><a class="btn alt" href="tel:+60177014268">Call</a></div>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
