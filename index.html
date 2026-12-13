@@ -41,6 +41,8 @@ if(p==='zh')location.replace('zh/'+location.hash);}catch(e){}})();
   "image": "https://www.wengloi.com/assets/img/hero-machinist.jpg",
   "description": "Machine shop in Ipoh, Perak since 1989: CNC and manual machining, breakdown repair and reconditioning of shafts, gears, rollers and rotors, prototyping, modification, and welding and fabrication. Shafts up to 4 m long and 300 mm diameter on a long-bed lathe; flanges and plates up to 1,600 mm diameter on a face lathe.",
   "foundingDate": "1989",
+  "numberOfEmployees": {"@type": "QuantitativeValue", "value": 19},
+  "knowsAbout": ["CNC machining", "Manual lathe turning", "Shaft repair and reconditioning", "Flange facing", "Build-up welding", "Reverse engineering", "3D scanning"],
   "founder": {"@type": "Person", "name": "Choo Tuon Loi"},
   "telephone": "+60177014268",
   "email": "wlmec.eng@gmail.com",
@@ -52,6 +54,7 @@ if(p==='zh')location.replace('zh/'+location.hash);}catch(e){}})();
     "postalCode": "31450",
     "addressCountry": "MY"
   },
+  "geo": {"@type": "GeoCoordinates", "latitude": 4.562106781637545, "longitude": 101.05255350252901},
   "hasMap": "https://maps.app.goo.gl/nK4toVswdyoJfBtD9",
   "openingHoursSpecification": [
     {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:30", "closes": "19:30"},
@@ -68,7 +71,7 @@ if(p==='zh')location.replace('zh/'+location.hash);}catch(e){}})();
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "CNC machining", "description": "CNC turning and machining centre work, one-off or batch."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Manual machining", "description": "Large manual turning: shafts up to 4 m long and 300 mm diameter, flanges and plates up to 1,600 mm diameter; milling, slotting and keyways."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Prototyping and reverse engineering", "description": "Parts made from drawings, samples or worn originals."}},
-      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "3D scanning for reverse engineering", "description": "Handheld 3D scanning (Creality Scan Raptor) of worn, broken or obsolete machine parts to reverse-engineer replacements."}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "3D scanning for reverse engineering", "description": "Handheld 3D scanning of worn, broken or obsolete machine parts to reverse-engineer replacements."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Modification", "description": "Resizing, re-boring, keyways and threads on existing parts."}},
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Welding and fabrication", "description": "Build-up welding before re-machining, and general fabrication."}}
     ]
@@ -130,16 +133,16 @@ if(p==='zh')location.replace('zh/'+location.hash);}catch(e){}})();
     <div class="grid3">
       <div class="card"><div class="zoom card-img"><img src="assets/img/work-gear-shaft-repair.jpg" alt="Gear and shaft assembly repair on lathe" data-i18n-alt="alt.gear" loading="lazy" width="640" height="480"></div><div class="idx">01</div><h3 data-i18n="svc.1.h">Repair &amp; Reconditioning</h3><p data-i18n="svc.1.p">Worn shafts, gears, rollers and rotors restored to spec — so you don't wait months for an overseas replacement.</p><a class="more" data-i18n="svc.more" href="services/breakdown-repair/">Learn more →</a></div>
       <div class="card"><div class="zoom card-img"><img src="assets/img/facility-cnc-centre.jpg" alt="CNC machining centre in operation with machinist" data-i18n-alt="alt.cncc" loading="lazy" width="675" height="1200"></div><div class="idx">02</div><h3 data-i18n="svc.2.h">CNC Machining</h3><p data-i18n="svc.2.p">CNC lathes and a high-speed machining centre for accurate, repeatable parts — one-off or batch production.</p><a class="more" data-i18n="svc.more" href="services/cnc-machining/">Learn more →</a></div>
-      <div class="card"><div class="zoom card-img"><img src="assets/img/work-large-ring.jpg" alt="Very large ring mounted on faceplate chuck of lathe" data-i18n-alt="alt.ring" loading="lazy" width="712" height="805"></div><div class="idx">03</div><h3 data-i18n="svc.3.h">Manual Machining</h3><p data-i18n="svc.3.p">Over 20 manual lathes and mills handle the big, odd and urgent jobs CNC shops turn away — long-bed lathes turn shafts up to 4&nbsp;m long and ø300&nbsp;mm, and a face lathe takes flanges and plates up to ø1,600&nbsp;mm.</p><a class="more" data-i18n="svc.more" href="services/large-turning/">Learn more →</a></div>
+      <div class="card"><div class="zoom card-img"><img src="assets/img/work-large-ring.jpg" alt="Very large ring mounted on faceplate chuck of lathe" data-i18n-alt="alt.ring" loading="lazy" width="712" height="805"></div><div class="idx">03</div><h3 data-i18n="svc.3.h">Manual Machining</h3><p data-i18n="svc.3.p">Over 20 manual lathes and mills handle big, odd-shaped and urgent jobs — long-bed lathes turn shafts up to 4&nbsp;m long and ø300&nbsp;mm, and a face lathe takes flanges and plates up to ø1,600&nbsp;mm.</p><a class="more" data-i18n="svc.more" href="services/large-turning/">Learn more →</a></div>
       <div class="card"><div class="idx">04</div><h3 data-i18n="svc.4.h">Prototyping</h3><p data-i18n="svc.4.p">Turn your drawing, sample or sketch into a working part. No drawing? We can measure or 3D-scan the worn original and reverse-engineer it.</p></div>
       <div class="card"><div class="idx">05</div><h3 data-i18n="svc.5.h">Modification</h3><p data-i18n="svc.5.p">Adapt existing parts and machines to new requirements — resizing, re-boring, keyways and threads.</p></div>
       <div class="card"><div class="idx">06</div><h3 data-i18n="svc.6.h">Welding &amp; Fabrication</h3><p data-i18n="svc.6.p">Build-up welding on worn surfaces before re-machining, plus general fabrication to complete the job in one place.</p></div>
     </div>
     <div class="scan">
-      <figure class="zoom"><img src="assets/img/service-3d-scanner.jpg" alt="Creality Scan Raptor handheld 3D scanner capturing a machine part" data-i18n-alt="alt.scan" loading="lazy" width="1007" height="689"></figure>
+      <figure class="zoom"><img src="assets/img/service-3d-scanner.jpg" alt="Handheld 3D scanner capturing a machine part" data-i18n-alt="alt.scan" loading="lazy" width="1007" height="689"></figure>
       <div>
         <h3 data-i18n="scan.h">3D scanning for reverse engineering</h3>
-        <p data-i18n="scan.p1">No drawing, and the part is worn, broken or obsolete? We scan it with our Creality Scan Raptor handheld 3D scanner, capture its real geometry, and use the scan to reverse-engineer a replacement.</p>
+        <p data-i18n="scan.p1">No drawing, and the part is worn, broken or obsolete? We scan it with our handheld 3D scanner, capture its real geometry, and use the scan to reverse-engineer a replacement.</p>
         <p data-i18n="scan.p2">The scan data guides the machining of the new part, so complex shapes can be copied accurately without waiting for an overseas replacement. WhatsApp us a photo of the part to start.</p>
       </div>
     </div>
@@ -184,7 +187,7 @@ if(p==='zh')location.replace('zh/'+location.hash);}catch(e){}})();
   <div class="wrap">
     <div data-i18n="caps.kicker" class="kicker">Production facilities</div>
     <h2 data-i18n="caps.h2">Capacity that covers small precision to very large</h2>
-    <p data-i18n="caps.lead" class="lead">Few shops in the region can turn 4-metre shafts or face flanges and plates up to ø1,600&nbsp;mm. We do both — alongside high-speed CNC work.</p>
+    <p data-i18n="caps.lead" class="lead">We turn shafts up to 4&nbsp;m long and face flanges and plates up to ø1,600&nbsp;mm, alongside high-speed CNC work.</p>
     <div class="cols">
       <div>
         <table>
@@ -240,7 +243,7 @@ if(p==='zh')location.replace('zh/'+location.hash);}catch(e){}})();
     <h2 data-i18n="faq.h2">Quick answers before you send a part</h2>
     <div class="faq">
       <details><summary data-i18n="faq.1.q">How long a shaft can Weng Loi turn?</summary><p data-i18n="faq.1.a">Up to 4 metres (4,000 mm) in length and ø300 mm in diameter, on the long-bed lathes. Flanges and plates up to ø1,600 mm in diameter are faced on a separate face lathe. The workshop has 23 manual horizontal lathes in total.</p></details>
-      <details><summary data-i18n="faq.2.q">Can Weng Loi make a part without a drawing?</summary><p data-i18n="faq.2.a">Yes. Parts can be made from a drawing, a sample or a sketch. If there is no drawing, the team can measure or 3D-scan the worn original (with a Creality Scan Raptor handheld 3D scanner) and reverse-engineer the part.</p></details>
+      <details><summary data-i18n="faq.2.q">Can Weng Loi make a part without a drawing?</summary><p data-i18n="faq.2.a">Yes. Parts can be made from a drawing, a sample or a sketch. If there is no drawing, the team can measure or 3D-scan the worn original (with a handheld 3D scanner) and reverse-engineer the part.</p></details>
       <details><summary data-i18n="faq.3.q">How do I get a quote?</summary><p data-i18n="faq.3.a">WhatsApp a photo, drawing or sample of the part to Lily on +60 17-701 4268. A phone photo with rough dimensions is enough to start. The engineers assess whether to repair, recondition or make a new part, and quote the practical, economical option. For urgent breakdowns, say so in the message.</p></details>
     </div>
     <p style="margin-top:28px"><a class="more" data-i18n="faq.more" href="faq/">Read all questions →</a></p>

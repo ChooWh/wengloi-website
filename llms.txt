@@ -14,11 +14,17 @@ Weng Loi Machinery Engineering was founded by Choo Tuon Loi. Team of 19. English
 - Materials: steels, non-ferrous metals, plastics, composites
 - Phone / WhatsApp: +60 17-701 4268 (Lily). Email: wlmec.eng@gmail.com
 - Instagram: https://www.instagram.com/weng_loi_machinery/
+- YouTube: https://www.youtube.com/@wengloi1989
+- Facebook: https://www.facebook.com/profile.php?id=61596508982383
 - Google Maps: https://maps.app.goo.gl/nK4toVswdyoJfBtD9
 
 ## Pages
 
 - [Home (English)](https://www.wengloi.com/): services, process, work gallery, capacity table, team, contact
+- [首页 (中文)](https://www.wengloi.com/zh/): the same home page in Simplified Chinese
+- [Breakdown repair](https://www.wengloi.com/services/breakdown-repair/) ([中文](https://www.wengloi.com/zh/services/breakdown-repair/)): urgent repair and reconditioning of shafts, gears, rollers and rotors
+- [CNC machining](https://www.wengloi.com/services/cnc-machining/) ([中文](https://www.wengloi.com/zh/services/cnc-machining/)): CNC turning and machining centre work, one-off or batch
+- [Large turning](https://www.wengloi.com/services/large-turning/) ([中文](https://www.wengloi.com/zh/services/large-turning/)): shafts up to 4 m long and ø300 mm; flanges and plates up to ø1,600 mm
 - [Frequently asked questions (English)](https://www.wengloi.com/faq/): short self-contained answers on services, location, hours, capacity and quotes
 - [常见问题 (中文)](https://www.wengloi.com/zh/faq/): the same answers in Simplified Chinese
 
@@ -28,7 +34,7 @@ Weng Loi Machinery Engineering was founded by Choo Tuon Loi. Team of 19. English
 - CNC machining: one-off or batch parts
 - Manual machining: large, odd and urgent jobs: shafts up to 4 m long and ø300 mm; flanges and plates up to ø1,600 mm
 - Prototyping: from drawing, sample or sketch; reverse-engineering from a worn original
-- 3D scanning: handheld Creality Scan Raptor 3D scanner used to reverse-engineer worn, broken or obsolete machine parts
+- 3D scanning: handheld 3D scanner used to reverse-engineer worn, broken or obsolete machine parts
 - Modification: resizing, re-boring, keyways and threads
 - Welding and fabrication: build-up welding before re-machining, general fabrication
 
