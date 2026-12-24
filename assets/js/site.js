@@ -13,17 +13,10 @@ if(burger&&menu){
 /* Language choice is remembered for the redirect script */
 $$('.lang a').forEach(function(a){a.addEventListener('click',function(){try{localStorage.setItem('wl-lang',a.getAttribute('data-lang'));}catch(e){}});});
 
-/* The one dealt moment: the capacity figures underline themselves when they reach the screen */
-var stats=$$('.capstat');
-if(stats.length&&'IntersectionObserver' in window){
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.6});
-  stats.forEach(function(s){io.observe(s);});
-}else{stats.forEach(function(s){s.classList.add('in');});}
-
 /* Lightbox for photos */
 var lb=$('#lb'); if(!lb) return;
 var lbImg=$('#lbImg'), lbCap=$('#lbCap'), cur=0, last=null;
-var items=$$('#gallery figure:not(.vid) img').concat($$('.machimg')).map(function(im){
+var items=$$('#gallery figure:not(.vid) img').map(function(im){
   var fig=im.closest('figure'); var c=fig?fig.querySelector('figcaption'):null;
   return {el:im,src:im.currentSrc||im.src,alt:im.alt,cap:c?c.textContent:(im.getAttribute('data-cap')||'')};
 });
